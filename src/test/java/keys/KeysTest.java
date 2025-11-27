@@ -9,10 +9,10 @@ import static org.testng.Assert.assertEquals;
 
 public class KeysTest extends BaseTest {
      @Test
-    public  void testBackkSpace(){
+    public  void testBackSpace(){
          var keyPage =  homePage.clickKeyPresses();
          keyPage.enterText("A" + Keys.BACK_SPACE);
-         assertEquals(keyPage.getResult(),"You entered: BACK_SPACE");
+         assertEquals(keyPage.getResult(),"You entered: BACK_SPACE!");
      }
 
     @Test
